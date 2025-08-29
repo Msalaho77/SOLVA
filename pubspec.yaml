@@ -1,0 +1,97 @@
+name: solva
+description: "A mobile app that helps students and teachers to achieve more progress."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.0.0
+  flutter_screenutil: ^5.9.3
+  flutter_svg: ^2.0.17
+  flutter_launcher_icons: ^0.14.3
+  permission_handler: ^11.3.1
+  dio: ^5.7.0
+  intl: ^0.20.2
+  get_storage: ^2.1.1
+  fluttertoast: ^8.2.10
+  pin_code_fields: ^8.0.1
+  connectivity_plus: ^6.1.2
+  lottie: ^3.3.1
+  flutter_staggered_animations: ^1.1.1
+  easy_localization: ^3.0.7
+  syncfusion_flutter_charts: ^28.2.4+1
+  url_launcher:
+  provider: ^6.1.1
+  calendar_date_picker2: ^2.0.0
+  image_picker:
+  flutter_html: ^3.0.0-beta.2
+  device_info_plus: ^10.1.0
+  local_auth: ^2.1.7
+  flutter_secure_storage: ^9.0.0
+  equatable: ^2.0.5
+  file_picker: ^8.0.0+1
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+#  flutter_lints: ^5.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+      - assets/images/
+      - assets/svg/
+      - assets/translations/
+      - assets/lottie/
+
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
